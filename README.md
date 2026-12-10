@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/soa-bhubaneswar-resume-template?ref=github)
 
-![SOA Bhubaneswar Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25a1e-b578-724a-b7e3-24e741fbf95e/1796813296257.webp)
+![SOA Bhubaneswar Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25a1e-b578-724a-b7e3-24e741fbf95e/1796813296257.webp)
 
 [Download the sample PDF](soa-bhubaneswar-resume-template.pdf)
 
